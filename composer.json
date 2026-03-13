@@ -1,0 +1,22 @@
+{
+    "name": "victor.carballo/app-salon_php_mvc_js_sass",
+    "description": "PROYECTO PELUQUERIA",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "MVC\\": "./",
+            "Controllers\\": "./controllers",
+            "Model\\": "./models",
+            "Classes\\": "./classes"
+        }
+    },
+    "authors": [
+        {
+            "name": "VICTOR CARBALLO"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
